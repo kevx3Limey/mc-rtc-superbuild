@@ -1,0 +1,7 @@
+include(${CMAKE_CURRENT_LIST_DIR}/interfaces/mc_mujoco.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/interfaces/kinova_mj_description.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/plugins/mc_residual_estimation.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/plugins/mc_ros_force_sensor.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/controllers/monodzukuri2024_kinova_demo.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/controllers/kinova_gravity_compensation_controller.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/controllers/kinova_controller.cmake)
